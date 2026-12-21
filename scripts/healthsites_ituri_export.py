@@ -74,7 +74,8 @@ BASE_URL = "https://healthsites.io/api/v3/facilities/"
 # Derived from OCHA/OSM COD-AB DRC provincial boundary (see header above)
 EXTENT = "27.4298,0.5196,31.3057,3.6835"
 
-OUTPUT = "healthsites_ituri_drc.geojson"
+# Written to data/ituri/ at the repository root, wherever the script is run from
+OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "ituri", "healthsites_ituri_drc.geojson")
 
 # ── API ───────────────────────────────────────────────────────────────────────
 

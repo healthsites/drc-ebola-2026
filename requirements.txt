@@ -1,0 +1,7 @@
+geopandas>=1.0
+pyogrio>=0.9
+shapely>=2.0
+pandas>=2.0
+numpy>=1.26
+rapidfuzz>=3.0
+requests>=2.31

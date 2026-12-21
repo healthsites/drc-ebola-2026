@@ -1,0 +1,5 @@
+scope,grid3_records,grid3_facilities,grid3_community_care_sites,grid3_zone_offices,osm_records,osm_facilities,osm_traditional_practitioners,osm_pharmacies,grid3_facilities_matched,pct_grid3_facilities_matched,osm_facilities_matched,pct_osm_facilities_matched,osm_facilities_without_grid3_match
+DRC,38995,34252,4439,304,3738,2887,282,523,1746,5.1,1749,60.6,1138
+69 zones with confirmed cases,4863,4181,639,43,729,530,118,44,317,7.6,320,60.4,210
+Ituri,2281,1666,578,37,284,278,0,4,151,9.1,154,55.4,124
+Nord-Kivu,2156,2118,23,15,705,374,253,42,273,12.9,273,73.0,101

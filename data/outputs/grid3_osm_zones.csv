@@ -1,0 +1,520 @@
+zs_uid,province,health_zone,grid3_records,grid3_facilities,grid3_facilities_matched,osm_records,osm_facilities,osm_facilities_matched,grid3_facilities_without_osm_match,osm_facilities_without_grid3_match,pct_grid3_matched,has_confirmed_cases,dashboard_grid3_count,dashboard_healthsites_count
+LOm8B3vy1qR,Bas-Uele,Aketi,20,20,0,0,0,0,20,0,0.0,False,19,0
+rLPkZegjzaS,Bas-Uele,Ango,23,23,0,0,0,0,23,0,0.0,True,21,0
+CO06cO2i4Nm,Bas-Uele,Bili,12,12,0,0,0,0,12,0,0.0,False,11,0
+ebKZ38Ejpb5,Bas-Uele,Bondo,16,16,0,0,0,0,16,0,0.0,False,14,0
+pggZxV6O3iF,Bas-Uele,Buta,18,18,0,0,0,0,18,0,0.0,True,18,0
+QU7amTjhWlQ,Bas-Uele,Ganga,25,25,0,0,0,0,25,0,0.0,True,21,0
+wqWNVs3uxpv,Bas-Uele,Likati,15,15,0,0,0,0,15,0,0.0,False,12,0
+jFTjaBOa844,Bas-Uele,Monga,14,14,0,0,0,0,14,0,0.0,False,11,0
+iqV2dwy0B1b,Bas-Uele,Poko,24,24,0,0,0,0,24,0,0.0,False,21,0
+EgtXyZdGsLP,Bas-Uele,Titule,12,12,0,0,0,0,12,0,0.0,False,12,0
+joxrJQ6anPt,Bas-Uele,Viadana,20,20,2,2,2,2,18,0,10.0,True,14,1
+rxk1YvYKi7j,Equateur,Basankusu,30,30,0,0,0,0,30,0,0.0,False,29,0
+NMRFBOfk41A,Equateur,Bikoro,30,30,11,20,20,11,19,9,36.7,False,28,19
+MMnBp2lllhf,Equateur,Bolenge,14,14,7,11,11,7,7,4,50.0,False,11,9
+lW6uPgrLYfi,Equateur,Bolomba,33,33,1,1,1,1,32,0,3.0,False,33,1
+dseqqnd0Nuw,Equateur,Bomongo,17,17,0,0,0,0,17,0,0.0,False,16,0
+gcWEhRl00iJ,Equateur,Djombo,16,16,0,0,0,0,16,0,0.0,False,16,0
+QltsFPvfG7J,Equateur,Iboko,20,20,4,4,4,4,16,0,20.0,False,19,6
+ER2ozdS2Ysm,Equateur,Ingende,22,22,1,3,3,1,21,2,4.5,False,21,1
+p40o8g3kdQL,Equateur,Irebu,17,17,0,0,0,0,17,0,0.0,False,8,0
+N1S6mK9QTE5,Equateur,Lilanga Bobangi,17,17,1,1,1,1,16,0,5.9,False,16,0
+CeO42blQ92C,Equateur,Lotumbe,23,23,0,0,0,0,23,0,0.0,False,21,0
+hH0vfyk0M5B,Equateur,Lukolela,21,21,0,0,0,0,21,0,0.0,False,20,0
+nXXpnAQ8M3v,Equateur,Makanza,22,22,0,0,0,0,22,0,0.0,False,22,0
+pBzecjfopeA,Equateur,Mampoko,20,18,2,2,2,2,16,0,11.1,False,20,2
+DmRUZqBRNzB,Equateur,Mbandaka,21,21,7,16,14,7,14,7,33.3,False,21,13
+FXSygz18Lfk,Equateur,Monieka,13,13,0,0,0,0,13,0,0.0,False,13,0
+Tt7ZtAGLNOp,Equateur,Ntondo,19,19,2,2,2,2,17,0,10.5,False,14,2
+J0LvPM9HPVN,Equateur,Wangata,17,17,8,40,34,8,9,26,47.1,False,16,34
+NR5cDy2jhiJ,Haut-Katanga,Kambove,71,60,0,0,0,0,60,0,0.0,False,68,0
+bAFJ18IAf2S,Haut-Katanga,Kapolowe,100,84,0,0,0,0,84,0,0.0,False,98,0
+Q22qlkhPQDO,Haut-Katanga,Kikula,79,77,1,3,3,1,76,2,1.3,False,82,0
+Kth7MQGYcrE,Haut-Katanga,Kilela Balanda,49,44,0,0,0,0,44,0,0.0,False,49,0
+fQLRnttyYlx,Haut-Katanga,Likasi,79,78,0,1,1,0,78,1,0.0,False,75,0
+rYWmyhhl1LP,Haut-Katanga,Mitwaba,70,50,0,0,0,0,50,0,0.0,False,72,0
+qzQdkny6PZ4,Haut-Katanga,Mufunga Sampwe,109,62,0,0,0,0,62,0,0.0,False,106,0
+EofZhh5yYMG,Haut-Katanga,Panda,39,37,0,1,1,0,37,1,0.0,False,41,0
+GpdRlogsSiE,Haut-Katanga,Kafubu,120,103,0,0,0,0,103,0,0.0,False,121,0
+uocpzPZHiEo,Haut-Katanga,Kamalondo,27,26,0,0,0,0,26,0,0.0,False,25,0
+zMfBT8xVQeH,Haut-Katanga,Kampemba,317,316,8,16,16,9,308,7,2.5,False,313,0
+Vue5tcMpaGh,Haut-Katanga,Kasenga,50,29,0,0,0,0,29,0,0.0,False,50,0
+OcTqzK4K1RV,Haut-Katanga,Kashobwe,33,25,0,0,0,0,25,0,0.0,False,33,0
+nhdQUgOeBQU,Haut-Katanga,Katuba,79,78,0,1,1,0,78,1,0.0,False,78,0
+IOin37HS2Wz,Haut-Katanga,Kenya,139,138,4,4,4,3,134,1,2.9,False,134,0
+iHmCGdXARXG,Haut-Katanga,Kilwa,101,82,0,0,0,0,82,0,0.0,False,106,0
+ZMH0kkBQFs9,Haut-Katanga,Kipushi,155,146,0,3,3,0,146,3,0.0,False,152,2
+QA2FRWLQqWE,Haut-Katanga,Kisanga,159,158,6,6,6,5,152,1,3.8,False,150,0
+sAsXOxkBdrE,Haut-Katanga,Kowe,13,12,0,1,1,0,12,1,0.0,False,12,0
+H8vCqAKUlyX,Haut-Katanga,Lubumbashi,268,267,13,45,29,14,254,15,4.9,False,254,62
+nNFVLFmkaAz,Haut-Katanga,Lukafu,57,53,1,1,1,1,52,0,1.9,False,56,1
+QteKQ66ixqO,Haut-Katanga,Mumbunda,182,180,5,14,12,6,175,6,2.8,False,159,0
+fdlN13eHB5u,Haut-Katanga,Pweto,70,54,3,4,4,3,51,1,5.6,False,72,2
+YFSLTwHFlOk,Haut-Katanga,Ruashi,273,270,11,24,23,11,259,12,4.1,False,244,0
+CSwaGvyMS6Z,Haut-Katanga,Sakania,184,169,0,0,0,0,169,0,0.0,False,187,0
+BdGu22qs6aS,Haut-Katanga,Tshamilemba,139,138,3,7,4,2,135,2,2.2,False,127,18
+uIuYpiQm6m8,Haut-Katanga,Vangu,25,24,0,1,0,0,24,0,0.0,False,25,0
+glucPFMOELN,Haut-Lomami,Bukama,59,57,18,22,22,18,39,4,31.6,False,55,18
+FWbGIJwFtFw,Haut-Lomami,Butumba,39,38,0,0,0,0,38,0,0.0,False,37,3
+BU8zas1K8mi,Haut-Lomami,Kabondo Dianda,79,78,1,1,1,1,77,0,1.3,False,71,1
+qZdoTKoMddO,Haut-Lomami,Kinkondja,50,49,0,0,0,0,49,0,0.0,False,43,0
+QZr08cvgmWI,Haut-Lomami,Lwamba,36,35,0,0,0,0,35,0,0.0,False,34,0
+N3b4xbGIP6r,Haut-Lomami,Malemba Nkulu,64,59,0,0,0,0,59,0,0.0,False,63,0
+XdR0dqdFNt4,Haut-Lomami,Mukanga,53,53,0,0,0,0,53,0,0.0,False,49,0
+hdDyVXgN46J,Haut-Lomami,Mulongo,41,41,2,2,2,2,39,0,4.9,False,39,2
+OyzUIt0IaeY,Haut-Lomami,Baka,6,5,0,0,0,0,5,0,0.0,False,5,1
+kWcBPRsa7lA,Haut-Lomami,Kabongo,69,68,0,0,0,0,68,0,0.0,False,68,0
+T0YXktZkPCF,Haut-Lomami,Kamina,66,64,6,8,6,6,58,0,9.4,False,61,0
+guov7iiEM6c,Haut-Lomami,Kaniama,75,75,0,0,0,0,75,0,0.0,False,74,0
+RonTeRt1of5,Haut-Lomami,Kayamba,34,30,0,0,0,0,30,0,0.0,False,33,0
+i1aUdilicx5,Haut-Lomami,Kinda,24,22,0,0,0,0,22,0,0.0,False,22,0
+mSpktJNvGmQ,Haut-Lomami,Kitenge,48,43,0,0,0,0,43,0,0.0,False,45,0
+cgc7FkCPcKb,Haut-Lomami,Songa,51,51,0,0,0,0,51,0,0.0,False,51,1
+NC2xavZLq2a,Haut-Uele,Aba,60,41,0,0,0,0,41,0,0.0,False,53,0
+qwBasnNFRFW,Haut-Uele,Boma Mangbetu,82,63,0,0,0,0,63,0,0.0,True,80,0
+ZEGVJVjXJJW,Haut-Uele,Doruma,29,24,0,0,0,0,24,0,0.0,False,25,0
+GkqfQB4CBwt,Haut-Uele,Dungu,104,91,1,1,1,1,90,0,1.1,True,98,0
+H0UZDpNtJ17,Haut-Uele,Faradje,54,40,0,0,0,0,40,0,0.0,False,50,0
+h1dItcsoHRw,Haut-Uele,Gombari,39,39,0,0,0,0,39,0,0.0,True,21,0
+lW6NlTXqGcv,Haut-Uele,Isiro,115,107,0,4,3,0,107,3,0.0,True,101,1
+PDPn74NtJzs,Haut-Uele,Niangara,73,55,0,0,0,0,55,0,0.0,False,72,0
+ZxQY9szHMx5,Haut-Uele,Pawa,99,63,1,3,3,1,62,2,1.6,True,92,0
+EGoMVOvVUAp,Haut-Uele,Rungu,42,42,0,0,0,0,42,0,0.0,True,33,0
+ET5R8zSN3gm,Haut-Uele,Wamba,92,68,0,0,0,0,68,0,0.0,True,87,0
+yNXb6VSdyPw,Haut-Uele,Makoro,73,55,0,0,0,0,55,0,0.0,False,71,0
+mS2mByLHkzL,Haut-Uele,Watsa,71,63,0,0,0,0,63,0,0.0,True,70,0
+QAjDPUD5eCo,Ituri,Adi,55,26,0,0,0,0,26,0,0.0,False,67,0
+CLboGR4F3lj,Ituri,Adja,44,26,4,5,5,4,22,1,15.4,True,50,0
+yKlg7zZ2xlH,Ituri,Angumu,66,43,0,0,0,0,43,0,0.0,False,61,0
+fM8IqjhdeyL,Ituri,Ariwara,79,52,24,38,38,24,28,14,46.2,True,77,23
+v8PqffapuVl,Ituri,Aru,50,38,0,0,0,0,38,0,0.0,True,47,0
+DFcltLEKLxj,Ituri,Aungba,58,44,0,0,0,0,44,0,0.0,True,58,0
+yS0pmMtanuT,Ituri,Biringi,68,47,0,0,0,0,47,0,0.0,False,66,0
+SkEKQLSulmp,Ituri,Kambala,38,19,0,0,0,0,19,0,0.0,True,41,0
+n1N4M95juaC,Ituri,Laybo,52,33,0,0,0,0,33,0,0.0,False,62,0
+qqGoQGSp1Dw,Ituri,Logo,67,45,0,0,0,0,45,0,0.0,True,65,0
+seNn0NUsKYn,Ituri,Mahagi,75,58,0,1,0,0,58,0,0.0,True,73,0
+gyRgzU4sTgY,Ituri,Nyarambe,107,78,2,2,2,2,76,0,2.6,False,104,1
+a2aJcbwnjoK,Ituri,Rimba,49,38,0,2,2,0,38,2,0.0,True,52,0
+Uc3GqWS8C0w,Ituri,Bambu,45,29,11,22,22,12,18,10,37.9,True,51,12
+rLadlFjzCh7,Ituri,Boga,22,13,11,17,17,11,2,6,84.6,True,31,12
+GPi6i83o7l6,Ituri,Bunia,180,176,23,46,42,21,153,21,13.1,True,160,57
+ApdB8z3Wrxt,Ituri,Damas,40,14,3,3,3,3,11,0,21.4,True,44,0
+OIhgsXcZf6x,Ituri,Drodro,59,35,3,8,8,3,32,5,8.6,True,60,6
+FDNwbfrJhkA,Ituri,Fataki,39,29,0,0,0,0,29,0,0.0,True,36,0
+X8zFJ7DJlRD,Ituri,Gety,67,43,1,8,8,1,42,7,2.3,True,69,10
+mgcXmrrvCZr,Ituri,Jiba,46,23,0,0,0,0,23,0,0.0,False,49,0
+sbyWSsdZ3tj,Ituri,Kilo,31,15,8,20,20,8,7,12,53.3,True,37,10
+i2mtQy4nTmD,Ituri,Komanda,116,106,2,2,2,2,104,0,1.9,True,145,3
+K0KK2tBPIRA,Ituri,Linga,47,20,0,0,0,0,20,0,0.0,False,49,0
+xGWcGHazqtw,Ituri,Lita,30,29,1,1,1,1,28,0,3.4,True,27,1
+xp3Y1OXHZLj,Ituri,Lolwa,57,45,8,19,19,9,37,10,17.8,True,65,8
+RjHZChl5gJQ,Ituri,Mambasa,75,51,4,9,9,4,47,5,7.8,True,76,4
+YpXUkTbtAPA,Ituri,Mandima,128,110,13,27,27,12,97,15,11.8,True,140,23
+YTZmP8g33YJ,Ituri,Mangala,31,29,0,0,0,0,29,0,0.0,True,26,0
+nv8tx681Gjd,Ituri,Mongbwalu,86,73,4,5,5,4,69,1,5.5,True,90,2
+tWlaqwSUheI,Ituri,Nia Nia,123,100,1,1,1,1,99,0,1.0,True,97,1
+TCE5waEW7Fi,Ituri,Nizi,55,38,3,5,5,3,35,2,7.9,True,59,4
+mGTaa8TFifO,Ituri,Nyankunde,42,25,4,6,6,4,21,2,16.0,True,49,2
+hWMdKGgsAIz,Ituri,Rethy,63,33,0,0,0,0,33,0,0.0,False,63,0
+vPxN2nZnBXK,Ituri,Rwampara,60,58,9,21,20,11,49,9,15.5,True,52,0
+rhj4btTd3i0,Ituri,Tchomia,31,25,12,16,16,14,13,2,48.0,True,36,7
+tTRg4cT07K7,Kasaï,Bulape,64,63,0,0,0,0,63,0,0.0,False,67,0
+Z3lr3MOHNLH,Kasaï,Dekese,97,86,0,0,0,0,86,0,0.0,False,97,0
+g9sayFS8d1p,Kasaï,Ilebo,70,63,0,0,0,0,63,0,0.0,False,71,0
+y1bSl3YWtJm,Kasaï,Kakenge,63,55,0,0,0,0,55,0,0.0,False,63,0
+d9la4YKNnto,Kasaï,Luebo,104,96,0,0,0,0,96,0,0.0,False,103,0
+vy2yqOs0J70,Kasaï,Mikope,133,127,0,0,0,0,127,0,0.0,False,131,0
+qdhh0JFWiW2,Kasaï,Mushenge,110,105,0,0,0,0,105,0,0.0,False,111,0
+dw1XnGf2aaU,Kasaï,Mweka,76,71,0,0,0,0,71,0,0.0,False,73,0
+phRBB1s5LJX,Kasaï,Ndjoko Mpunda,93,80,0,0,0,0,80,0,0.0,False,91,0
+bNFyJIkjMdY,Kasaï,Banga Lubaka,93,88,0,0,0,0,88,0,0.0,False,88,0
+jCOBMIbRlMV,Kasaï,Kalonda Ouest,146,145,23,35,32,23,122,9,15.9,False,147,28
+BTGp4czwZRN,Kasaï,Kamonia,141,138,5,9,9,5,133,4,3.6,False,141,10
+j6OryFADgoN,Kasaï,Kamwesha,191,190,9,10,10,9,181,1,4.7,False,191,10
+YyPtkSv7bB3,Kasaï,Kanzala,117,114,4,5,5,4,110,1,3.5,False,115,3
+IDFKkakVBRc,Kasaï,Kitangwa,118,111,0,0,0,0,111,0,0.0,False,115,0
+g0UqlSRyINa,Kasaï,Mutena,113,110,0,0,0,0,110,0,0.0,False,110,0
+ilgYm3DfbGP,Kasaï,Nyanga,48,44,0,0,0,0,44,0,0.0,False,48,0
+rsaI3zncNG9,Kasaï,Tshikapa,117,115,5,5,5,5,110,0,4.3,False,115,4
+HYPBUncgldT,Kasaï-Central,Bena Leka,67,53,0,0,0,0,53,0,0.0,False,67,0
+CXIGn9khu8A,Kasaï-Central,Bena Tshadi,38,31,0,0,0,0,31,0,0.0,False,38,0
+FwiMpLozKls,Kasaï-Central,Bilomba,53,36,0,0,0,0,36,0,0.0,False,52,0
+MlE1k08houk,Kasaï-Central,Bobozo,15,13,0,0,0,0,13,0,0.0,False,15,0
+Al39AWPqFCc,Kasaï-Central,Bunkonde,44,31,0,0,0,0,31,0,0.0,False,44,0
+F8Spet7wqMK,Kasaï-Central,Demba,75,62,0,0,0,0,62,0,0.0,False,75,0
+kye1r2XW3YV,Kasaï-Central,Dibaya,65,53,0,0,0,0,53,0,0.0,False,65,0
+m2DHxGhogWK,Kasaï-Central,Kananga,140,125,0,2,2,0,125,2,0.0,False,136,0
+Ko8qaFXjOIM,Kasaï-Central,Katende,48,39,0,0,0,0,39,0,0.0,False,47,0
+dwBRSfVBpk6,Kasaï-Central,Katoka,47,43,2,2,2,2,41,0,4.7,False,46,0
+ZIEdn6Pptv7,Kasaï-Central,Lubondaie,63,52,0,0,0,0,52,0,0.0,False,63,0
+FTamklKvHl5,Kasaï-Central,Lubunga,37,27,0,0,0,0,27,0,0.0,False,38,0
+SAt8yoeSMjD,Kasaï-Central,Lukonga,48,34,0,0,0,0,34,0,0.0,False,47,1
+csMZZqDFCvW,Kasaï-Central,Mikalayi,88,61,0,1,1,0,61,1,0.0,False,88,0
+Ied3F9RYVfg,Kasaï-Central,Muetshi,50,39,0,0,0,0,39,0,0.0,False,50,0
+QtlqWolz843,Kasaï-Central,Mutoto,41,28,0,0,0,0,28,0,0.0,False,42,0
+mixGG8ryrT9,Kasaï-Central,Ndekesha,76,61,0,0,0,0,61,0,0.0,False,76,0
+wq3tWiKJkNr,Kasaï-Central,Ndesha,38,32,0,0,0,0,32,0,0.0,False,38,1
+U6rNBblejC5,Kasaï-Central,Tshikaji,58,47,0,0,0,0,47,0,0.0,False,58,0
+k3UBz1nclY7,Kasaï-Central,Tshikula,60,48,0,0,0,0,48,0,0.0,False,60,0
+r9jRmNpYalx,Kasaï-Central,Kalomba,61,44,0,0,0,0,44,0,0.0,False,60,0
+lRLzCt3aMHM,Kasaï-Central,Luambo,84,77,0,0,0,0,77,0,0.0,False,82,0
+etpyShZCZEs,Kasaï-Central,Luiza,81,71,0,0,0,0,71,0,0.0,False,81,0
+hi9gSpIVzai,Kasaï-Central,Masuika,94,87,1,1,1,1,86,0,1.1,False,94,1
+AH4FtBD4MqK,Kasaï-Central,Tshibala,61,51,0,0,0,0,51,0,0.0,False,62,0
+OxPPcQLweov,Kasaï-Central,Yangala,90,58,0,0,0,0,58,0,0.0,False,90,0
+pzMw9DUQ6An,Kasaï-Oriental,Bibanga,70,40,2,3,3,2,38,1,5.0,False,68,3
+xx5xiY5vVBa,Kasaï-Oriental,Bipemba,84,62,1,2,2,1,61,1,1.6,False,81,0
+ZxyZ7L3ynso,Kasaï-Oriental,Bonzola,69,68,3,5,4,3,65,1,4.4,False,67,2
+GZJ4wCF5dr8,Kasaï-Oriental,Cilundu,103,39,0,0,0,0,39,0,0.0,False,102,0
+EpoRodQJ1La,Kasaï-Oriental,Citenge,68,54,1,1,1,1,53,0,1.9,False,64,1
+Z5I1TvCKVcG,Kasaï-Oriental,Dibindi,71,58,1,1,1,1,57,0,1.7,False,70,1
+f1b3q0aLFzW,Kasaï-Oriental,Diulu,58,55,1,1,1,1,54,0,1.8,False,54,0
+k7iudxSjdn7,Kasaï-Oriental,Kabeya Kamwanga,114,43,0,0,0,0,43,0,0.0,False,113,0
+HN9etyIXrEE,Kasaï-Oriental,Kansele,43,40,0,0,0,0,40,0,0.0,False,41,0
+w9GBwODOJNY,Kasaï-Oriental,Kasansa,89,70,0,0,0,0,70,0,0.0,False,83,0
+FvSLntNvpao,Kasaï-Oriental,Lubilanji,69,66,0,0,0,0,66,0,0.0,False,67,0
+ucEXrvC3lau,Kasaï-Oriental,Lukelenge,74,61,0,1,1,0,61,1,0.0,False,71,0
+vyzwR6KnN2M,Kasaï-Oriental,Miabi,52,34,1,1,1,1,33,0,2.9,False,48,1
+v4bwDhzBFks,Kasaï-Oriental,Mpokolo,40,37,0,0,0,0,37,0,0.0,False,38,0
+L4fvzJb0ijt,Kasaï-Oriental,Mukumbi,81,67,0,1,1,0,67,1,0.0,False,79,1
+HllryitwQ4u,Kasaï-Oriental,Muya,49,47,1,1,1,1,46,0,2.1,False,46,0
+amSVlGShY91,Kasaï-Oriental,Nzaba,73,68,0,0,0,0,68,0,0.0,False,73,0
+sxo8WzGfbXk,Kasaï-Oriental,Tshilenge,77,63,0,0,0,0,63,0,0.0,False,70,0
+PuF5BL8Npna,Kasaï-Oriental,Tshishimbi,84,28,1,1,1,1,27,0,3.6,False,80,1
+sZ2goXLKmQX,Kinshasa,Bumbu,152,150,15,30,29,15,135,14,10.0,False,153,29
+D1jF9OzETge,Kinshasa,Kalamu 1,98,97,14,22,20,12,83,8,14.4,False,88,15
+Z3DMBdrM8Df,Kinshasa,Kalamu 2,72,70,6,12,10,7,64,3,8.6,False,67,12
+TuzDrpZ9zzl,Kinshasa,Kasa Vubu,64,63,16,30,25,18,47,7,25.4,False,57,23
+NwNyAitXVsr,Kinshasa,Kingabwa,157,156,43,117,69,41,113,28,27.6,False,150,57
+Vv9L3W7VMrX,Kinshasa,Kisenso,235,234,96,247,164,97,138,67,41.0,False,240,57
+tCLXgZBBLQ0,Kinshasa,Lemba,179,178,43,126,72,37,135,35,24.2,False,168,48
+JhJFxKnFvmJ,Kinshasa,Limete,188,186,30,59,56,31,156,25,16.1,False,171,39
+SqWL31RNyKx,Kinshasa,Makala,151,147,13,20,16,13,134,3,8.8,False,150,15
+UrJlHRGZGGJ,Kinshasa,Matete,101,99,24,115,83,29,75,54,24.2,False,94,31
+vvrhCzWzc0J,Kinshasa,Ngaba,115,111,11,25,19,14,100,5,9.9,False,120,13
+LSvg2jR0rEQ,Kinshasa,Ngiri Ngiri,82,79,25,38,30,22,54,8,31.6,False,79,28
+QzpHCAKe31e,Kinshasa,Biyela,156,152,18,25,25,17,134,8,11.8,False,158,20
+wTaqhPcijDM,Kinshasa,Kikimi,136,127,11,16,16,12,116,4,8.7,False,137,11
+cycttnJlR4L,Kinshasa,Kimbanseke,217,211,38,99,67,41,173,26,18.0,False,215,26
+ZTt8HbFGrY4,Kinshasa,Kingasani,143,142,12,17,17,10,130,7,8.5,False,141,28
+tkbMhp2kIT2,Kinshasa,Maluku 1,120,111,13,15,15,13,98,2,11.7,False,118,20
+nq4LAyXUm8a,Kinshasa,Maluku 2,64,58,10,21,21,10,48,11,17.2,False,62,25
+F0zQH8NbaIx,Kinshasa,Masina 1,240,239,50,88,67,48,189,19,20.9,False,230,14
+hL8oJfWHx3g,Kinshasa,Masina 2,185,182,17,21,21,15,165,6,9.3,False,185,42
+rK2ODHilbAP,Kinshasa,Ndjili,185,183,60,117,104,64,123,40,32.8,False,181,51
+m0D9iUAjJ1G,Kinshasa,Nsele,405,395,20,31,28,20,375,8,5.1,False,404,18
+BjbUZ5acV7t,Kinshasa,Bandalungwa,76,74,19,36,27,20,55,7,25.7,False,71,27
+uw3SOxNTDP4,Kinshasa,Barumbu,118,117,14,29,21,13,103,8,12.0,False,115,16
+ShcGSNMpF7z,Kinshasa,Binza Meteo,79,77,13,31,28,14,64,14,16.9,False,70,48
+m5B0okd0KaZ,Kinshasa,Binza Ozone,234,229,20,45,38,20,209,18,8.7,False,234,22
+L3vMLScAbZ6,Kinshasa,Gombe,77,76,21,62,40,21,55,19,27.6,False,72,37
+xZy8t34pvs6,Kinshasa,Kinshasa,96,95,12,21,17,11,83,6,12.6,False,89,17
+oeP2sQLMCuy,Kinshasa,Kintambo,78,77,8,20,15,9,69,6,10.4,False,84,11
+Ab6jrKWO5EZ,Kinshasa,Kokolo,44,42,14,21,20,12,28,8,33.3,False,40,2
+qbe5m6fVfMT,Kinshasa,Lingwala,58,57,9,23,18,10,48,8,15.8,False,59,11
+ubl3NORPhsC,Kinshasa,Mont Ngafula 1,228,227,32,65,57,33,195,24,14.1,False,226,35
+gMhYDNcoZSe,Kinshasa,Mont Ngafula 2,286,276,22,46,45,22,254,23,8.0,False,283,41
+kyBo3gA8qoh,Kinshasa,Police,28,27,6,11,11,5,21,6,22.2,False,30,1
+nbSOIch7Mbc,Kinshasa,Selembao,280,276,26,50,42,25,250,17,9.4,False,276,39
+djWn21U4AVy,Kongo-Central,Boma,41,41,1,5,5,1,40,4,2.4,False,39,1
+vquecO03tD0,Kongo-Central,Boma Bungu,52,52,0,0,0,0,52,0,0.0,False,40,1
+bV04pTUIL8A,Kongo-Central,Kangu,56,56,0,0,0,0,56,0,0.0,False,29,0
+F1WHo6oyNag,Kongo-Central,Kinkonzi,36,36,0,0,0,0,36,0,0.0,False,16,0
+ADqfcJ05GHD,Kongo-Central,Kitona,7,7,0,0,0,0,7,0,0.0,False,7,0
+TQ5nmMVD9uY,Kongo-Central,Kizu,33,33,0,0,0,0,33,0,0.0,False,20,0
+ZekPSH5fUQ0,Kongo-Central,Kuimba,39,39,0,0,0,0,39,0,0.0,False,21,0
+KlQNBFiC8Cf,Kongo-Central,Lukula,51,51,1,3,3,1,50,2,2.0,False,49,0
+Zbg4fiy6f3t,Kongo-Central,Muanda,16,16,0,4,2,0,16,2,0.0,False,16,1
+hniXpSX7Zrq,Kongo-Central,Tshela,32,32,0,0,0,0,32,0,0.0,False,18,0
+ZRDAZVZ4HMV,Kongo-Central,Vaku,18,18,0,0,0,0,18,0,0.0,False,10,0
+DD5m0lzETfF,Kongo-Central,Inga,41,41,0,0,0,0,41,0,0.0,False,32,0
+zuuFyMjjK7i,Kongo-Central,Kibunzi,35,35,0,0,0,0,35,0,0.0,False,27,0
+DaXi5vRLqh3,Kongo-Central,Luozi,26,26,0,0,0,0,26,0,0.0,False,23,0
+muQLQumKnyM,Kongo-Central,Mangembo,49,49,0,0,0,0,49,0,0.0,False,40,0
+pFhuqRaXTSO,Kongo-Central,Matadi,59,59,7,12,9,7,52,2,11.9,False,53,3
+n0NjjahdTLk,Kongo-Central,Nsona Mpangu,51,51,1,2,2,1,50,1,2.0,False,47,2
+JBCsFIBR2IO,Kongo-Central,Nzanza,44,44,3,5,5,3,41,2,6.8,False,40,0
+fWrUdkX9JEv,Kongo-Central,Seke Banza,50,50,0,0,0,0,50,0,0.0,False,29,0
+VGFWIr5Rx1D,Kongo-Central,Boko Kivulu,51,51,0,2,2,0,51,2,0.0,False,34,2
+MjmIRJaAC1H,Kongo-Central,Gombe Matadi,49,49,0,0,0,0,49,0,0.0,False,35,0
+bBTWb8cD9Z3,Kongo-Central,Kimpangu,33,33,0,0,0,0,33,0,0.0,False,15,0
+XXKTLp8q7wJ,Kongo-Central,Kimpese,59,59,0,1,1,0,59,1,0.0,False,28,0
+ZSbsXl7Zsf8,Kongo-Central,Kimvula,33,33,0,0,0,0,33,0,0.0,False,20,1
+pZobW0wXW6e,Kongo-Central,Kisantu,31,31,3,4,4,3,28,1,9.7,False,30,0
+DZV9ipxIsg1,Kongo-Central,Kwilu Ngongo,61,61,0,2,2,0,61,2,0.0,False,39,0
+yb4Q3Xo1EUo,Kongo-Central,Massa,41,41,0,1,1,0,41,1,0.0,False,25,0
+PDfWsEoWLcy,Kongo-Central,Mbanza Ngungu,43,43,5,13,13,5,38,8,11.6,False,25,6
+fuiphWnOGii,Kongo-Central,Ngidinga,45,45,0,1,1,0,45,1,0.0,False,44,0
+TqMyBh0yNwZ,Kongo-Central,Nselo,54,54,0,0,0,0,54,0,0.0,False,44,0
+RJDVdKIftDZ,Kongo-Central,Sona Bata,23,23,0,7,7,0,23,7,0.0,False,18,0
+JkaDYyGpdPX,Kwango,Kahemba,64,62,0,0,0,0,62,0,0.0,False,52,0
+LhkH0lpHnU0,Kwango,Kajiji,64,63,0,0,0,0,63,0,0.0,False,62,0
+ni4XTmpzmVX,Kwango,Kisanji,32,28,0,0,0,0,28,0,0.0,False,31,0
+Kl436vOuc9s,Kwango,Panzi,89,89,1,1,1,1,88,0,1.1,False,89,0
+dazaa6QjHa1,Kwango,Tembo,50,49,0,0,0,0,49,0,0.0,False,48,0
+tUhIQ4MVPVI,Kwango,Boko,78,77,0,0,0,0,77,0,0.0,False,74,0
+vyNZCFIed9O,Kwango,Feshi,83,77,0,0,0,0,77,0,0.0,False,81,0
+eIpu2GCPTIP,Kwango,Kasongo Lunda,62,62,2,6,6,2,60,4,3.2,False,62,0
+Qx104OFTrS6,Kwango,Kenge,84,77,1,1,1,1,76,0,1.3,False,82,0
+lJaJ763sqNI,Kwango,Kimbao,55,53,0,0,0,0,53,0,0.0,False,50,0
+c66ur6Nda04,Kwango,Kitenda,60,59,0,0,0,0,59,0,0.0,False,53,0
+jzvghlGm7Hp,Kwango,Mwela Lembwa,61,58,2,4,4,2,56,2,3.4,False,62,0
+Otc087GDtkQ,Kwango,Popokabaka,56,56,2,2,2,2,54,0,3.6,False,55,2
+xUfv1fcnAmb,Kwango,Wamba Luadi,33,33,1,9,9,1,32,8,3.0,False,34,0
+k06WV7FTN9D,Kwilu,Bagata,68,67,1,1,1,1,66,0,1.5,False,68,0
+KJPFKwgcqyd,Kwilu,Bandundu,77,76,8,16,12,8,68,4,10.5,False,74,12
+IgSLfQbGSnF,Kwilu,Djuma,77,76,0,0,0,0,76,0,0.0,False,76,0
+DrEgd3k7YFu,Kwilu,Kikongo,78,77,0,0,0,0,77,0,0.0,False,76,0
+poOqTlUDT0A,Kwilu,Sia,81,66,0,0,0,0,66,0,0.0,False,81,0
+fXTBfVcge4w,Kwilu,Vanga,81,80,1,2,2,1,79,1,1.2,False,80,2
+e6Wpbl5nqcD,Kwilu,Bulungu,128,126,0,0,0,0,126,0,0.0,False,126,0
+GuAIPcinFIj,Kwilu,Gungu,91,89,1,1,1,1,88,0,1.1,False,90,0
+riGgtQ9beB5,Kwilu,Idiofa,122,120,0,0,0,0,120,0,0.0,False,121,0
+jSLnBqCXCzW,Kwilu,Ipamu,74,73,0,0,0,0,73,0,0.0,False,74,0
+GaaOhIJU3Bx,Kwilu,Kikwit Nord,132,130,3,5,5,3,127,2,2.3,False,130,1
+Y8Hlj8DpZHc,Kwilu,Kikwit Sud,78,77,0,1,1,0,77,1,0.0,False,77,0
+GaFyM05saxx,Kwilu,Kimputu,62,60,0,0,0,0,60,0,0.0,False,63,0
+QVjGTE0nOen,Kwilu,Kingandu,43,41,4,7,7,4,37,3,9.8,False,43,6
+O3KmMLK10ru,Kwilu,Koshibanda,87,86,0,0,0,0,86,0,0.0,False,87,0
+WziDY5wD1fX,Kwilu,Lusanga,110,109,0,0,0,0,109,0,0.0,False,110,0
+VYlgP4yyY7F,Kwilu,Masi Manimba,112,111,0,0,0,0,111,0,0.0,False,113,0
+N1K2MB4mUJ8,Kwilu,Moanza,51,50,0,0,0,0,50,0,0.0,False,51,1
+tPnKr9Z2phW,Kwilu,Mokala,84,83,0,1,1,0,83,1,0.0,False,84,1
+JRaVxSGfJ9Z,Kwilu,Mosango,48,46,0,0,0,0,46,0,0.0,False,47,0
+Tt1rjDuQtRh,Kwilu,Mukedi,77,76,0,0,0,0,76,0,0.0,False,77,0
+CyHuq664hCU,Kwilu,Mungindu,57,56,0,0,0,0,56,0,0.0,False,59,0
+smw3DtURc1n,Kwilu,Pay Kongila,70,68,0,0,0,0,68,0,0.0,False,69,0
+NxFuYzZy7Bn,Kwilu,Yasa Bonga,125,123,0,0,0,0,123,0,0.0,False,126,0
+S7r6j8vvjBa,Lomami,Kabinda,117,93,3,3,3,3,90,0,3.2,False,118,2
+hyVNQXTLM57,Lomami,Kalambayi Kabanga,93,86,1,1,1,1,85,0,1.2,False,93,1
+HDHPGpYow9n,Lomami,Kalonda Est,76,67,0,0,0,0,67,0,0.0,False,77,0
+KxcxIF0z6y3,Lomami,Kamana,145,132,0,0,0,0,132,0,0.0,False,145,0
+hhPQBTvWnWR,Lomami,Lubao,98,92,0,1,1,0,92,1,0.0,False,99,0
+v92Jk9YbTsC,Lomami,Ludimbi Lukula,63,54,0,0,0,0,54,0,0.0,False,63,0
+Ca5EitY4zzl,Lomami,Mulumba,123,100,0,0,0,0,100,0,0.0,False,125,0
+TQFaajAiBvD,Lomami,Ngandajika,66,60,3,3,3,3,57,0,5.0,False,79,3
+JMyFFcdmIMU,Lomami,Tshofa,69,53,0,0,0,0,53,0,0.0,False,70,0
+vnt8fprZWxI,Lomami,Kalenda,122,103,0,0,0,0,103,0,0.0,False,121,0
+rg471npPLBo,Lomami,Kamiji,57,33,0,0,0,0,33,0,0.0,False,57,0
+LREYTGTn3sk,Lomami,Kanda Kanda,110,58,0,0,0,0,58,0,0.0,False,109,0
+gYjfhzYH5ra,Lomami,Luputa,151,131,1,1,1,1,130,0,0.8,False,151,1
+x0EmG1LRyjy,Lomami,Makota,51,46,2,4,4,2,44,2,4.3,False,50,3
+yft32K4WOYZ,Lomami,Mweneditu,131,111,1,2,1,1,110,0,0.9,False,127,1
+gMiVopcM4An,Lomami,Wikong,46,34,0,0,0,0,34,0,0.0,False,46,0
+kwvvScW5Xgj,Lualaba,Dilolo,54,34,1,2,2,1,33,1,2.9,False,54,2
+I42uxuyvTXt,Lualaba,Kafakumba,58,49,0,0,0,0,49,0,0.0,False,57,0
+Ux1WH67fWJJ,Lualaba,Kalamba,54,47,0,0,0,0,47,0,0.0,False,54,0
+qdhfi48INZJ,Lualaba,Kapanga,74,67,0,0,0,0,67,0,0.0,False,73,0
+kiFDojGFG3x,Lualaba,Kasaji,87,82,0,0,0,0,82,0,0.0,False,90,0
+yIYFKwCgYVZ,Lualaba,Sandoa,48,45,0,0,0,0,45,0,0.0,False,54,0
+cw1CZyDiPyA,Lualaba,Bunkeya,23,17,0,0,0,0,17,0,0.0,False,20,0
+mSQE0BqfXOy,Lualaba,Dilala,178,172,1,3,3,1,171,2,0.6,False,176,0
+eWGgthNBOZ8,Lualaba,Fungurume,241,228,0,2,2,0,228,2,0.0,False,234,0
+yAdgorGUtcE,Lualaba,Kanzenze,95,85,0,0,0,0,85,0,0.0,False,96,0
+uFV6BUpJi7E,Lualaba,Lualaba,246,230,0,0,0,0,230,0,0.0,False,243,0
+goYHUDWT3jn,Lualaba,Lubudi,39,35,0,1,1,0,35,1,0.0,False,36,1
+xMdqjEKgZLw,Lualaba,Manika,222,222,0,4,3,0,222,3,0.0,False,216,0
+S0Ne5rWQhxw,Lualaba,Mutshatsha,22,17,0,0,0,0,17,0,0.0,False,22,0
+Vf0Hzcf5ux3,Mai-Ndombe,Banzow Moke,59,52,0,0,0,0,52,0,0.0,False,57,0
+PIT5UiywHIa,Mai-Ndombe,Inongo,126,109,15,15,15,15,94,0,13.8,False,122,16
+dQ9r634pZZF,Mai-Ndombe,Kiri,58,55,3,4,4,3,52,1,5.5,False,55,0
+IIMpZbLeAvx,Mai-Ndombe,Mimia,42,32,0,0,0,0,32,0,0.0,False,42,0
+Kts0Ppbd4En,Mai-Ndombe,Ntandembelo,65,56,0,0,0,0,56,0,0.0,False,63,0
+ZOLJkw5FviP,Mai-Ndombe,Oshwe,121,104,1,1,1,1,103,0,1.0,False,120,0
+NyvJf4zd0Sj,Mai-Ndombe,Pendjwa,51,45,14,20,20,14,31,6,31.1,False,51,20
+VOwZTRAt0Ak,Mai-Ndombe,Yumbi,75,58,1,4,3,1,57,2,1.7,False,75,1
+GcP2B8nmUVo,Mai-Ndombe,Bokoro,132,120,0,0,0,0,120,0,0.0,False,130,0
+MiaMAqYujLY,Mai-Ndombe,Bolobo,68,52,0,0,0,0,52,0,0.0,False,68,0
+DlpIIdkVKyg,Mai-Ndombe,Bosobe,71,58,0,0,0,0,58,0,0.0,False,71,0
+nTMZjDaAgBb,Mai-Ndombe,Kwamouth,77,67,0,0,0,0,67,0,0.0,False,77,0
+EDu64jGXwRe,Mai-Ndombe,Mushie,88,68,1,1,1,1,67,0,1.5,False,88,0
+j89PZlq83OT,Mai-Ndombe,Nioki,96,79,0,3,2,0,79,2,0.0,False,93,1
+ncFyk9qnjro,Maniema,Kabambare,65,45,0,2,2,0,45,2,0.0,False,67,3
+y08g1DjhBXu,Maniema,Kampene,104,77,0,0,0,0,77,0,0.0,False,106,0
+MRRlnyr6MW6,Maniema,Kasongo,77,51,0,1,1,0,51,1,0.0,False,77,0
+FMXSE1MWvdO,Maniema,Kibombo,69,38,9,14,14,9,29,5,23.7,False,70,15
+MMeukZwYdI1,Maniema,Kunda,161,118,0,0,0,0,118,0,0.0,False,162,0
+rmoJzmAeUZq,Maniema,Lusangi,77,53,1,1,1,1,52,0,1.9,False,77,0
+SWIUdbyuNVh,Maniema,Samba,58,42,0,0,0,0,42,0,0.0,False,59,0
+aPONdpnYXAn,Maniema,Saramabila,80,61,0,0,0,0,61,0,0.0,False,79,0
+BmjuXfI9o9i,Maniema,Tunda,69,43,1,1,1,1,42,0,2.3,False,68,0
+w1BnPOcmluI,Maniema,Alunguli,50,44,0,0,0,0,44,0,0.0,False,50,0
+ZHRREbCOGwG,Maniema,Kailo,136,115,0,1,1,0,115,1,0.0,False,136,0
+IpT4QLSAYMK,Maniema,Kalima,99,85,0,0,0,0,85,0,0.0,False,99,0
+lbUq2j3aRYh,Maniema,Kindu,189,184,2,3,3,2,182,1,1.1,False,187,1
+ie0dbeVpvnB,Maniema,Pangi,66,45,0,0,0,0,45,0,0.0,False,66,0
+YuGk2dXTvKj,Maniema,Ferekeni,56,38,0,0,0,0,38,0,0.0,False,56,0
+HtQZ7yf79SN,Maniema,Lubutu,84,64,1,1,1,1,63,0,1.6,False,85,0
+BsSB1PA58Qp,Maniema,Obokote,47,28,0,0,0,0,28,0,0.0,False,48,0
+EyMlz2Qvcmt,Maniema,Punia,88,69,0,1,1,0,69,1,0.0,False,89,0
+KxsehuKFqW3,Mongala,Bumba,109,88,0,0,0,0,88,0,0.0,False,109,0
+Kc3iE3HU6mA,Mongala,Lolo,92,64,0,1,1,0,64,1,0.0,False,93,0
+Yo6u0UIHrfc,Mongala,Yamaluka,81,56,0,0,0,0,56,0,0.0,False,81,0
+J1sz6yfmelr,Mongala,Yambuku,153,107,1,1,1,1,106,0,0.9,False,155,0
+wqYpElLVfnN,Mongala,Yamongili,77,56,0,0,0,0,56,0,0.0,False,79,0
+a0M4XJunan2,Mongala,Binga,111,77,0,0,0,0,77,0,0.0,False,109,0
+DvgAtRmciu7,Mongala,Bongandanga,86,53,0,0,0,0,53,0,0.0,False,84,0
+w70GpRgNj01,Mongala,Boso Manzi,83,55,1,1,1,1,54,0,1.8,False,85,1
+rWbNwJffOMY,Mongala,Boso Mondanda,83,56,0,0,0,0,56,0,0.0,False,85,0
+jm3dqXXoblR,Mongala,Bosondjo,91,66,0,0,0,0,66,0,0.0,False,90,0
+Xol9qIrf1Gi,Mongala,Lisala,137,107,0,0,0,0,107,0,0.0,False,137,0
+YrNj0gTvp4l,Mongala,Pimu,88,63,0,0,0,0,63,0,0.0,False,88,0
+GLky3WLKZTi,Nord-Kivu,Alimbongo,65,64,1,4,1,1,63,0,1.6,True,61,17
+msg2MyMGhKv,Nord-Kivu,Beni,236,236,9,77,26,9,227,17,3.8,True,228,81
+TtaXlLIpy8b,Nord-Kivu,Biena,82,80,0,2,2,0,80,2,0.0,True,80,0
+foR0DRLqtdJ,Nord-Kivu,Butembo,133,132,6,34,8,6,126,2,4.5,True,122,41
+XoJ3dLz68aj,Nord-Kivu,Kalunguta,108,108,2,10,3,2,106,1,1.9,True,105,55
+vFJcnSDGQS0,Nord-Kivu,Kamango,19,19,3,5,5,3,16,2,15.8,False,12,4
+woJBeEpIZdy,Nord-Kivu,Katwa,224,223,16,75,26,16,207,10,7.2,True,222,120
+amGiV9h9C2I,Nord-Kivu,Kyondo,49,49,19,21,21,19,30,2,38.8,True,47,49
+oTtGHeQSotN,Nord-Kivu,Lubero,43,42,16,34,31,16,26,15,38.1,True,37,41
+svtAZQ9nVl0,Nord-Kivu,Mabalako,116,116,2,3,3,2,114,1,1.7,True,108,23
+IyDb5geWMDN,Nord-Kivu,Manguredjipa,59,58,1,1,1,1,57,0,1.7,True,57,4
+kQCMPbHKQ93,Nord-Kivu,Masereka,27,26,7,15,15,7,19,8,26.9,True,22,16
+VooLsNf0dDB,Nord-Kivu,Musienene,81,81,37,45,43,37,44,6,45.7,True,76,39
+TnjfqDbxtwP,Nord-Kivu,Mutwanga,102,102,4,4,4,4,98,0,3.9,True,96,18
+zOOAshOz4Cz,Nord-Kivu,Oicha,58,57,4,7,7,4,53,3,7.0,True,54,16
+EsZ68sGXB5Y,Nord-Kivu,Vuhovi,44,44,14,20,14,14,30,0,31.8,True,44,34
+reOlSi4YUvZ,Nord-Kivu,Bambo,17,16,8,8,8,8,8,0,50.0,False,15,6
+qa1TBnjJilP,Nord-Kivu,Binza,30,29,0,0,0,0,29,0,0.0,False,28,0
+CFKkX16A1rM,Nord-Kivu,Birambizo,15,15,0,0,0,0,15,0,0.0,False,15,1
+t8tjGKVhkl3,Nord-Kivu,Goma,35,35,13,35,18,13,22,5,37.1,True,32,36
+bzo7dCPSXS2,Nord-Kivu,Itebero,27,27,0,0,0,0,27,0,0.0,False,22,0
+RSaqeeEezZl,Nord-Kivu,Karisimbi,142,141,28,71,35,28,113,7,19.9,False,137,108
+Hxf5Q4aK6Ad,Nord-Kivu,Katoyi,25,25,0,5,3,1,25,2,0.0,False,22,10
+ZLgC2OOesbS,Nord-Kivu,Kayna,90,89,2,26,4,2,87,2,2.2,True,89,24
+OKMskHnAdPh,Nord-Kivu,Kibirizi,25,25,2,3,2,2,23,0,8.0,True,25,5
+is2bUIOxBUG,Nord-Kivu,Kibua,21,21,3,5,5,3,18,2,14.3,False,17,4
+xS36Jly2x2T,Nord-Kivu,Kirotshe,36,36,27,121,31,26,9,5,75.0,False,30,113
+D6IRek5MhIt,Nord-Kivu,Masisi,36,35,25,28,26,25,10,1,71.4,False,31,16
+OZYtwRFkc5Z,Nord-Kivu,Mweso,28,28,0,0,0,0,28,0,0.0,False,25,6
+WLVe6Xt7Xum,Nord-Kivu,Nyiragongo,35,34,18,30,25,18,16,7,52.9,False,30,8
+Qnxdx1xJkXt,Nord-Kivu,Pinga,21,21,0,1,1,0,21,1,0.0,False,20,0
+nXYw6kLqc0y,Nord-Kivu,Rutshuru,27,26,0,1,0,0,26,0,0.0,False,22,5
+iQA2NO6cMnJ,Nord-Kivu,Rwanguba,78,56,4,12,4,4,52,0,7.1,False,77,9
+xIs8yXFjb9Y,Nord-Kivu,Walikale,22,22,2,2,2,2,20,0,9.1,False,18,0
+a4pMwNr59bj,Nord-Ubangi,Abuzi,16,16,0,0,0,0,16,0,0.0,False,16,0
+aU2jY9HAg9u,Nord-Ubangi,Bili,23,23,0,0,0,0,23,0,0.0,False,23,0
+HT0MyE7KoXx,Nord-Ubangi,Bosobolo,21,21,0,0,0,0,21,0,0.0,False,20,0
+R9J0n0C1U0s,Nord-Ubangi,Businga,21,21,1,1,1,1,20,0,4.8,False,20,0
+lIWxyiAegfN,Nord-Ubangi,Gbadolite,18,18,2,2,2,2,16,0,11.1,False,16,0
+N3EOJsjCXzW,Nord-Ubangi,Karawa,28,28,0,1,1,0,28,1,0.0,False,28,0
+ARnHjae4l5S,Nord-Ubangi,Loko,22,22,1,1,1,1,21,0,4.5,False,17,0
+e3onjTOWxjS,Nord-Ubangi,Mobayi Mbongo,25,25,1,2,2,1,24,1,4.0,False,25,0
+CSvyaLZJiEt,Nord-Ubangi,Wapinda,14,14,0,0,0,0,14,0,0.0,True,14,0
+PzrqwW6m5Wz,Nord-Ubangi,Wasolo,22,22,1,1,1,1,21,0,4.5,False,21,0
+Bou7OgEKEp1,Nord-Ubangi,Yakoma,17,17,0,0,0,0,17,0,0.0,True,16,0
+Qx49Xk4whc5,Sankuru,Bena Dibele,81,59,0,0,0,0,59,0,0.0,False,84,0
+lDx3qiOSC3F,Sankuru,Djalo Ndjeka,66,48,0,0,0,0,48,0,0.0,False,66,0
+IPDJ2AFLJ1q,Sankuru,Katako Kombe,116,86,0,0,0,0,86,0,0.0,False,115,0
+aUOLee25Tko,Sankuru,Kole,84,72,0,0,0,0,72,0,0.0,False,86,0
+fJD7wOwwi4M,Sankuru,Lodja,114,98,0,0,0,0,98,0,0.0,False,113,0
+L08zgLln431,Sankuru,Lomela,92,77,0,0,0,0,77,0,0.0,False,93,0
+x6qA2FLnw1e,Sankuru,Lusambo,85,67,0,0,0,0,67,0,0.0,False,83,0
+Bf1FDCIjIoE,Sankuru,Omendjadi,88,69,0,0,0,0,69,0,0.0,False,87,0
+Rw3GsgKRHj5,Sankuru,Ototo,79,62,0,0,0,0,62,0,0.0,False,81,0
+hdi8WfQrxeD,Sankuru,Tshudi Loto,94,66,0,0,0,0,66,0,0.0,False,95,0
+UXxD0fWI2yS,Sankuru,Vanga Kete,76,41,0,0,0,0,41,0,0.0,False,77,0
+TJpOhLF2cXo,Sankuru,Dikungu,98,81,2,2,2,2,79,0,2.5,False,98,1
+S6nnhxGaPR3,Sankuru,Minga,52,38,3,4,4,3,35,1,7.9,False,62,2
+yzgZ77cqLEc,Sankuru,Pania Mutombo,52,34,0,1,1,0,34,1,0.0,False,52,0
+fjTwDPXTHPR,Sankuru,Tshumbe,89,62,1,1,1,1,61,0,1.6,False,88,0
+dw6cxRCsTBH,Sankuru,Wembo Nyama,50,36,2,2,2,2,34,0,5.6,False,68,0
+aOghManYK5E,Sud-Kivu,Bagira,58,58,6,12,7,6,52,1,10.3,False,58,12
+Th9eFA4VSq6,Sud-Kivu,Bunyakiri,34,34,0,0,0,0,34,0,0.0,False,34,0
+jOxDAa0HM4a,Sud-Kivu,Ibanda,107,106,21,45,27,21,85,6,19.8,False,105,41
+Bxi65HPz420,Sud-Kivu,Idjwi,44,44,18,24,22,18,26,4,40.9,False,44,21
+zqUe1DuDMxH,Sud-Kivu,Kabare,22,22,0,0,0,0,22,0,0.0,False,22,0
+bfFprcRp0YO,Sud-Kivu,Kadutu,114,113,17,24,19,17,96,2,15.0,False,113,19
+OWrtstWKEly,Sud-Kivu,Kalehe,23,23,0,0,0,0,23,0,0.0,False,23,0
+euP5fSU9vky,Sud-Kivu,Kalole,31,31,0,0,0,0,31,0,0.0,False,31,0
+iPD8STDLALc,Sud-Kivu,Kalonge,21,21,0,0,0,0,21,0,0.0,False,21,0
+rv3KA7DrJCO,Sud-Kivu,Kamituga,40,40,18,25,24,18,22,6,45.0,False,40,22
+lXfXl6ZJQWI,Sud-Kivu,Kaniola,24,24,0,0,0,0,24,0,0.0,False,23,0
+TpB2SUwsDbn,Sud-Kivu,Katana,26,26,0,2,1,0,26,1,0.0,False,27,2
+a2dADiJAGrT,Sud-Kivu,Kaziba,21,21,0,0,0,0,21,0,0.0,False,21,0
+n1r14Rh3NvB,Sud-Kivu,Kitutu,29,29,0,0,0,0,29,0,0.0,False,28,0
+UkT2MUS83YY,Sud-Kivu,Lulingu,22,22,0,0,0,0,22,0,0.0,False,22,0
+oNybyvjU5ZT,Sud-Kivu,Minova,25,25,0,0,0,0,25,0,0.0,False,25,6
+cXkCT53xxfk,Sud-Kivu,Miti Murhesa,33,33,1,3,3,1,32,2,3.0,True,33,2
+JzBIOZSJfmJ,Sud-Kivu,Mubumbano,25,25,0,0,0,0,25,0,0.0,False,24,0
+tJmFpEp4TCb,Sud-Kivu,Mulungu,41,41,0,0,0,0,41,0,0.0,False,41,0
+nfYQfVxJRyJ,Sud-Kivu,Mwana,26,26,0,0,0,0,26,0,0.0,False,27,0
+Q3HTytyiRyL,Sud-Kivu,Mwenga,55,54,2,4,3,2,52,1,3.7,False,55,4
+sai4xbqW0CL,Sud-Kivu,Nyangezi,20,20,0,1,1,0,20,1,0.0,False,20,0
+R1E0VjRQ4SN,Sud-Kivu,Nyantende,21,21,1,1,1,1,20,0,4.8,False,20,0
+MOESL4KbKoV,Sud-Kivu,Shabunda,31,31,1,4,3,1,30,2,3.2,False,30,0
+x4xQfjclCTo,Sud-Kivu,Walungu,40,40,0,0,0,0,40,0,0.0,False,40,0
+roraCGWMUQ0,Sud-Kivu,Fizi,43,43,36,109,91,36,7,55,83.7,False,43,89
+CP7PqKqIADY,Sud-Kivu,Haut Plateau,24,24,0,0,0,0,24,0,0.0,False,24,0
+ZwpyTsxIyb3,Sud-Kivu,Itombwe,17,17,0,0,0,0,17,0,0.0,False,18,0
+lF2aCHDydzn,Sud-Kivu,Kimbi Lulenge,25,25,11,13,13,11,14,2,44.0,False,25,11
+XFUHGajCqjY,Sud-Kivu,Lemera,31,31,0,0,0,0,31,0,0.0,False,28,1
+i3NxrFDG9hU,Sud-Kivu,Minembwe,19,19,0,0,0,0,19,0,0.0,False,18,0
+pWBu6qPNvdv,Sud-Kivu,Nundu,25,25,9,11,11,9,16,2,36.0,False,26,7
+jkonpGckbPg,Sud-Kivu,Ruzizi,34,34,1,2,2,1,33,1,2.9,False,31,0
+mx8PkwuIR5x,Sud-Kivu,Uvira,32,32,2,5,5,2,30,3,6.2,False,31,4
+aVeCzXx2CDZ,Sud-Ubangi,Bangabola,72,49,0,0,0,0,49,0,0.0,False,72,0
+k31uAjnzhTj,Sud-Ubangi,Bogosenubea,117,83,0,0,0,0,83,0,0.0,False,117,0
+izt3XGlBrmK,Sud-Ubangi,Bokonzi,178,152,0,1,1,0,152,1,0.0,False,180,0
+kYp7VK3USwS,Sud-Ubangi,Bominenge,85,78,0,0,0,0,78,0,0.0,False,86,0
+FzA1yCf8PY7,Sud-Ubangi,Boto,85,69,0,0,0,0,69,0,0.0,False,85,0
+J1nws7yZLvv,Sud-Ubangi,Budjala,80,56,0,0,0,0,56,0,0.0,False,81,0
+uCYafBxBtO8,Sud-Ubangi,Bulu,92,56,0,0,0,0,56,0,0.0,True,93,0
+hlvN8zeyDZz,Sud-Ubangi,Bwamanda,77,46,0,0,0,0,46,0,0.0,False,78,0
+F2sZHvPlln6,Sud-Ubangi,Gemena,263,253,0,1,0,0,253,0,0.0,False,269,0
+C6xrZPQNxHd,Sud-Ubangi,Kungu,105,85,0,0,0,0,85,0,0.0,False,106,0
+ArdlF8PnpYL,Sud-Ubangi,Libenge,123,69,0,0,0,0,69,0,0.0,False,127,0
+HL8XdWF8Sne,Sud-Ubangi,Mawuya,86,53,0,0,0,0,53,0,0.0,False,86,0
+BWravV88qKy,Sud-Ubangi,Mbaya,43,22,0,0,0,0,22,0,0.0,False,44,0
+GMlNzqj2WDG,Sud-Ubangi,Ndage,85,59,0,0,0,0,59,0,0.0,False,87,0
+nX75O17I2sY,Sud-Ubangi,Tandala,108,93,0,0,0,0,93,0,0.0,False,109,0
+QNFYEQrW7Dy,Sud-Ubangi,Zongo,54,46,0,0,0,0,46,0,0.0,False,50,0
+dihBljVQG6z,Tanganyika,Ankoro,36,36,1,1,1,1,35,0,2.8,False,33,1
+QmaankDWQSm,Tanganyika,Kabalo,60,59,0,0,0,0,59,0,0.0,False,60,0
+pCawLGK8jaD,Tanganyika,Kiambi,34,33,1,2,2,1,32,1,3.0,False,32,1
+rDRhOPd3q1u,Tanganyika,Kongolo,42,41,0,1,1,0,41,1,0.0,False,42,0
+oU2G5jtXxFx,Tanganyika,Manono,33,32,0,1,1,0,32,1,0.0,False,32,0
+W7IdWpJnPra,Tanganyika,Mbulula,51,50,0,0,0,0,50,0,0.0,False,49,1
+kH7KijWY3eF,Tanganyika,Kalemie,131,130,17,39,33,18,113,15,13.1,False,126,22
+dj29qACRqOf,Tanganyika,Kansimba,38,37,0,0,0,0,37,0,0.0,False,37,0
+adxBRCwSlWc,Tanganyika,Moba,170,168,0,0,0,0,168,0,0.0,False,170,0
+SpDmHrCCVal,Tanganyika,Nyemba,144,143,14,19,19,13,129,6,9.8,False,144,9
+uz41FkMd6Gb,Tanganyika,Nyunzu,39,38,0,0,0,0,38,0,0.0,False,37,0
+jaNYqjAceGA,Tshopo,Bafwagbogbo,68,48,0,1,1,0,48,1,0.0,False,68,1
+pLBZiohnxFC,Tshopo,Bafwasende,69,42,2,3,3,2,40,1,4.8,True,69,0
+WxBLTUjeyfB,Tshopo,Banalia,131,97,2,2,2,2,95,0,2.1,False,129,1
+dxiEfVDsieA,Tshopo,Bengamisa,101,68,0,0,0,0,68,0,0.0,False,103,0
+Al5GBxzCgMe,Tshopo,Kabondo,103,87,2,1,1,1,85,0,2.3,True,102,0
+cbLNDeAYrGo,Tshopo,Lowa,57,47,0,0,0,0,47,0,0.0,False,57,0
+I9d1F9TGn33,Tshopo,Lubunga,70,40,0,0,0,0,40,0,0.0,True,70,0
+ZHIrX4z487c,Tshopo,Makiso Kisangani,178,168,3,12,7,4,165,3,1.8,True,179,7
+wOWB7WbNuSN,Tshopo,Mangobo,73,69,1,2,2,1,68,1,1.4,True,73,0
+G2crAXygKeF,Tshopo,Opala,140,109,0,0,0,0,109,0,0.0,False,140,0
+G1OIhUfxLw5,Tshopo,Opienge,52,30,0,0,0,0,30,0,0.0,False,53,1
+IMkgSD6FVjc,Tshopo,Tshopo,81,66,0,0,0,0,66,0,0.0,True,79,0
+ThkZT6koPKj,Tshopo,Ubundu,65,47,0,1,1,0,47,1,0.0,False,62,0
+RowlA1nBHee,Tshopo,Wanierukula,49,37,0,0,0,0,37,0,0.0,True,50,0
+HHv5opVWeoY,Tshopo,Yahisuli,99,59,0,0,0,0,59,0,0.0,False,100,0
+IQjyCunMvUt,Tshopo,Yakusu,86,52,1,1,1,1,51,0,1.9,False,85,0
+S8Vd8dUvIqT,Tshopo,Yaleko,113,86,0,0,0,0,86,0,0.0,False,112,0
+yS5rrhCjubi,Tshopo,Basali,74,38,0,0,0,0,38,0,0.0,False,74,0
+SxrrguFFktT,Tshopo,Basoko,96,79,0,0,0,0,79,0,0.0,False,97,0
+dtBcztLoZpn,Tshopo,Isangi,100,76,1,1,1,1,75,0,1.3,False,100,0
+D4KWg03yZrX,Tshopo,Yabaondo,108,74,0,0,0,0,74,0,0.0,False,108,0
+quf7vedArhs,Tshopo,Yahuma,101,80,0,0,0,0,80,0,0.0,False,101,0
+CPZTm1VIXB9,Tshopo,Yalimbongo,96,69,5,6,6,5,64,1,7.2,False,98,5
+gBHYNsh9EjA,Tshuapa,Befale,56,40,0,1,1,0,40,1,0.0,False,54,0
+Uyz1XxXNBKB,Tshuapa,Boende,140,127,9,10,10,9,118,1,7.1,False,138,3
+J7p1ASHGpX4,Tshuapa,Djolu,102,86,0,0,0,0,86,0,0.0,False,101,0
+hM2ZsK1vEox,Tshuapa,Lingomo,58,45,0,0,0,0,45,0,0.0,False,59,0
+Oiv2yYIjRrm,Tshuapa,Mompono,42,32,0,0,0,0,32,0,0.0,False,42,0
+VnNdiJcF3rF,Tshuapa,Monkoto,76,68,1,1,1,1,67,0,1.5,False,76,0
+qa0zXM6tGPJ,Tshuapa,Wema,76,67,0,0,0,0,67,0,0.0,False,76,0
+rhVkq8RX6BV,Tshuapa,Bokungu,97,82,0,0,0,0,82,0,0.0,False,97,0
+PpY62UBIBEf,Tshuapa,Busanga,54,42,0,0,0,0,42,0,0.0,False,53,0
+S3K6ShnHjIY,Tshuapa,Ikela,109,91,0,0,0,0,91,0,0.0,False,107,0
+sJNFC3s1djp,Tshuapa,Mondombe,98,84,0,0,0,0,84,0,0.0,False,98,0
+pVmIEdIFeUJ,Tshuapa,Yalifafu,86,71,0,0,0,0,71,0,0.0,False,86,0
